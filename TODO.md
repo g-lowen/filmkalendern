@@ -21,6 +21,7 @@
 - [x] Film page: top part (poster, facts, IMDb)
 - [x] Film page: genres, accordions with our reviews, IMDb and Rotten Tomatoes
 - [ ] About page (text to be written)
-- [ ] Reviewers: list + one page per person
+- [x] Reviewers: list
+- [x] Reviewers: one page per person
 - [x] Update favicon and review the logo
 - [ ] Test on mobile

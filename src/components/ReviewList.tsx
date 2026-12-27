@@ -3,29 +3,43 @@ import Button from '@mui/material/Button'
 import Divider from '@mui/material/Divider'
 import Stack from '@mui/material/Stack'
 import Typography from '@mui/material/Typography'
+import { Link } from 'react-router'
 import { reviewFormUrl } from '../data/index.ts'
+import { formatDate } from '../formatDate.ts'
 import { formatDecimal } from '../formatDecimal.ts'
+import { getAverageRating } from '../reviewers.ts'
 import type { Review } from '../types.ts'
 import ReviewComment from './ReviewComment.tsx'
 import Score from './Score.tsx'
 import UserAvatar from './UserAvatar.tsx'
 
-function formatDate(isoDate: string): string {
-  return new Date(isoDate).toLocaleDateString('sv-SE', { day: 'numeric', month: 'long' })
-}
-
 function ReviewItem({ review }: { review: Review }) {
   return (
     <Box component="li">
       <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
-        <UserAvatar initials={review.initials} />
-        <Box sx={{ flexGrow: 1, minWidth: 0 }}>
-          <Typography sx={{ fontWeight: 500, overflowWrap: 'anywhere' }}>
-            {review.firstName}
-          </Typography>
-          <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-            {formatDate(review.createdAt)}
-          </Typography>
+        <Box
+          component={Link}
+          to={`/recensenter/${review.userId}`}
+          sx={{
+            flexGrow: 1,
+            minWidth: 0,
+            display: 'flex',
+            alignItems: 'center',
+            gap: 1.5,
+            color: 'inherit',
+            textDecoration: 'none',
+            '&:hover .name': { textDecoration: 'underline' },
+          }}
+        >
+          <UserAvatar userId={review.userId} initials={review.initials} />
+          <Box sx={{ minWidth: 0 }}>
+            <Typography className="name" sx={{ fontWeight: 500, overflowWrap: 'anywhere' }}>
+              {review.firstName}
+            </Typography>
+            <Typography variant="body2" sx={{ color: 'text.secondary' }}>
+              {formatDate(review.createdAt)}
+            </Typography>
+          </Box>
         </Box>
         <Score value={String(review.rating)} suffix="/10" />
       </Box>
@@ -47,12 +61,11 @@ export default function ReviewList({ reviews }: { reviews: Review[] }) {
     )
   }
 
-  const average = reviews.reduce((sum, { rating }) => sum + rating, 0) / reviews.length
   const newestFirst = reviews.toSorted((a, b) => b.createdAt.localeCompare(a.createdAt))
 
   return (
     <>
-      <Score value={formatDecimal(average)} suffix="/10" size="large" />
+      <Score value={formatDecimal(getAverageRating(reviews))} suffix="/10" size="large" />
       <Typography sx={{ color: 'text.secondary' }}>Snittbetyg</Typography>
       <Divider sx={{ my: 2 }} />
       <Stack

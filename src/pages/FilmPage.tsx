@@ -1,7 +1,6 @@
-import ArrowBackIcon from '@mui/icons-material/ArrowBack'
 import Box from '@mui/material/Box'
-import Button from '@mui/material/Button'
-import { Link, useParams } from 'react-router'
+import { useParams } from 'react-router'
+import BackLink from '../components/BackLink.tsx'
 import FilmHeader from '../components/FilmHeader.tsx'
 import FilmRatings from '../components/FilmRatings.tsx'
 import ToBeAnnounced from '../components/ToBeAnnounced.tsx'
@@ -16,14 +15,7 @@ export default function FilmPage() {
 
   return (
     <>
-      <Button
-        component={Link}
-        to={`/?manad=${film.month}`}
-        startIcon={<ArrowBackIcon />}
-        sx={{ mb: 2 }}
-      >
-        Till kalendern
-      </Button>
+      <BackLink to={`/?manad=${film.month}`}>Till kalendern</BackLink>
       {isReleased(film.month) ? (
         <>
           <FilmHeader film={film} />

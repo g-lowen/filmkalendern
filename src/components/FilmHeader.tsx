@@ -2,6 +2,7 @@ import Box from '@mui/material/Box'
 import Chip from '@mui/material/Chip'
 import Stack from '@mui/material/Stack'
 import Typography from '@mui/material/Typography'
+import { getMonthFilmName } from '../months.ts'
 import { getPosterUrl } from '../posterUrl.ts'
 import type { Film } from '../types.ts'
 import PageTitle from './PageTitle.tsx'
@@ -24,6 +25,9 @@ export default function FilmHeader({ film }: { film: Film }) {
         />
       )}
       <Box sx={{ minWidth: 0 }}>
+        <Typography sx={{ color: 'primary.main', fontWeight: 500 }}>
+          {getMonthFilmName(film.month)}
+        </Typography>
         <PageTitle>{film.title}</PageTitle>
         <Typography>{film.director}</Typography>
         <Typography sx={{ color: 'text.secondary' }}>
