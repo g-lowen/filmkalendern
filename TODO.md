@@ -22,5 +22,5 @@
 - [x] Film page: genres, accordions with our reviews, IMDb and Rotten Tomatoes
 - [ ] About page (text to be written)
 - [ ] Reviewers: list + one page per person
-- [ ] Update favicon and review the logo
+- [x] Update favicon and review the logo
 - [ ] Test on mobile

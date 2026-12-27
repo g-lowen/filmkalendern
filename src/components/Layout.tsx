@@ -1,6 +1,5 @@
 import CalendarMonthIcon from '@mui/icons-material/CalendarMonth'
 import InfoIcon from '@mui/icons-material/Info'
-import MovieIcon from '@mui/icons-material/Movie'
 import PeopleIcon from '@mui/icons-material/People'
 import AppBar from '@mui/material/AppBar'
 import BottomNavigation from '@mui/material/BottomNavigation'
@@ -44,7 +43,13 @@ export default function Layout() {
               textDecoration: 'none',
             }}
           >
-            <MovieIcon color="primary" />
+            <Box
+              component="img"
+              src={`${import.meta.env.BASE_URL}favicon.svg`}
+              alt=""
+              // Centers the calendar page, not its rings, on the capital letters.
+              sx={{ width: 32, height: 32, transform: 'translateY(-3px)' }}
+            />
             <Typography
               component="span"
               sx={{ typography: 'h2', fontSize: '1.75rem', lineHeight: 1 }}
