@@ -1,0 +1,74 @@
+[
+  {
+    "month": 1,
+    "title": "Testfilm januari",
+    "director": "Test Testsson",
+    "releaseYear": 2000
+  },
+  {
+    "month": 2,
+    "title": "Testfilm februari",
+    "director": "Test Testsson",
+    "releaseYear": 2001
+  },
+  {
+    "month": 3,
+    "title": "Testfilm mars",
+    "director": "Test Testsson",
+    "releaseYear": 2002
+  },
+  {
+    "month": 4,
+    "title": "Testfilm april",
+    "director": "Test Testsson",
+    "releaseYear": 2003
+  },
+  {
+    "month": 5,
+    "title": "Testfilm maj",
+    "director": "Test Testsson",
+    "releaseYear": 2004
+  },
+  {
+    "month": 6,
+    "title": "Testfilm juni",
+    "director": "Test Testsson",
+    "releaseYear": 2005
+  },
+  {
+    "month": 7,
+    "title": "Testfilm juli",
+    "director": "Test Testsson",
+    "releaseYear": 2006
+  },
+  {
+    "month": 8,
+    "title": "Testfilm augusti",
+    "director": "Test Testsson",
+    "releaseYear": 2007
+  },
+  {
+    "month": 9,
+    "title": "Testfilm september",
+    "director": "Test Testsson",
+    "releaseYear": 2008
+  },
+  {
+    "month": 10,
+    "title": "Testfilm oktober",
+    "director": "Test Testsson",
+    "releaseYear": 2009
+  },
+  {
+    "month": 11,
+    "title": "Testfilm november",
+    "director": "Test Testsson",
+    "releaseYear": 2010
+  },
+  {
+    "month": 12,
+    "title": "Testfilm december",
+    "director": "Test Testsson",
+    "releaseYear": 2011
+  }
+]
