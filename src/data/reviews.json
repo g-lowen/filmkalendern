@@ -1,11 +1,135 @@
 [
   {
     "userId": "user-1",
-    "firstName": "Test",
-    "initials": "TT",
+    "firstName": "Anna",
+    "initials": "AB",
+    "month": 1,
+    "rating": 9,
+    "comment": "Hade glömt hur bra den är. Slutet på stranden får mig att gråta varje gång.",
+    "createdAt": "2027-01-04T19:12:40.000Z"
+  },
+  {
+    "userId": "user-2",
+    "firstName": "Erik",
+    "initials": "EÅ",
+    "month": 1,
+    "rating": 10,
+    "comment": "Bästa filmen som gjorts.",
+    "createdAt": "2027-01-06T20:47:03.000Z"
+  },
+  {
+    "userId": "user-3",
+    "firstName": "Fatima",
+    "initials": "FH",
+    "month": 1,
+    "rating": 8,
+    "comment": "Jag hade höga förväntningar eftersom alla alltid säger att det här är världens bästa film, och den höll nästan hela vägen. Det jag gillade mest var vänskapen mellan Andy och Red. Den får växa fram långsamt, utan stora gester, och därför känns den på riktigt.\n\nDäremot tycker jag att direktören och vakterna blir lite väl endimensionella. De är onda för att filmen behöver att de är onda. Musiken är också ganska övertydlig ibland, som om vi inte skulle förstå att det är sorgligt annars.\n\nMen scenen där han spelar opera i högtalarna och alla på gården stannar upp är något av det finaste jag har sett. Bara den är värd hela speltiden.",
+    "createdAt": "2027-01-10T15:05:19.000Z"
+  },
+  {
+    "userId": "user-4",
+    "firstName": "Oskar",
+    "initials": "OL",
+    "month": 1,
+    "rating": 6,
+    "comment": "Bra, men lite överskattad. Lång startsträcka och allt löser sig väl smidigt på slutet.",
+    "createdAt": "2027-01-12T21:31:55.000Z"
+  },
+  {
+    "userId": "user-5",
+    "firstName": "Anna",
+    "initials": "AK",
+    "month": 1,
+    "rating": 9,
+    "comment": "Såg den för första gången! Fattade inte alls att han grävde en tunnel bakom affischen. Jag satt och var irriterad på att ingenting hände, och så visar det sig att han har planerat allt i nästan tjugo år. Morgan Freemans berättarröst gör dessutom halva filmen. Kommer definitivt att se om den, och nästa gång ska jag hålla koll på alla ledtrådar.",
+    "createdAt": "2027-01-17T18:20:11.000Z"
+  },
+  {
+    "userId": "user-6",
+    "firstName": "Johan",
+    "initials": "JÖ",
     "month": 1,
     "rating": 7,
-    "comment": "Test",
-    "createdAt": "2026-12-27T18:43:21.000Z"
+    "comment": "Stabil.",
+    "createdAt": "2027-01-23T10:02:37.000Z"
+  },
+  {
+    "userId": "user-7",
+    "firstName": "Maja",
+    "initials": "MN",
+    "month": 1,
+    "rating": 8,
+    "comment": "Mysig fängelsefilm, om man nu kan säga så.",
+    "createdAt": "2027-01-30T20:15:00.000Z"
+  },
+  {
+    "userId": "user-2",
+    "firstName": "Erik",
+    "initials": "EÅ",
+    "month": 2,
+    "rating": 9,
+    "comment": "Ett erbjudande man inte kan tacka nej till.",
+    "createdAt": "2027-02-03T19:40:22.000Z"
+  },
+  {
+    "userId": "user-7",
+    "firstName": "Maja",
+    "initials": "MN",
+    "month": 2,
+    "rating": 4,
+    "comment": "Somnade efter två timmar. Förlåt.",
+    "createdAt": "2027-02-07T17:18:45.000Z"
+  },
+  {
+    "userId": "user-4",
+    "firstName": "Oskar",
+    "initials": "OL",
+    "month": 2,
+    "rating": 10,
+    "comment": "Klippningen mellan dopet och morden är helt otrolig. Michael står i kyrkan och svär att han tar avstånd från djävulen, samtidigt som hans män går från plats till plats och röjer undan alla fiender. Orgelmusiken binder ihop allt och blir mer och mer hotfull. Jag har sett filmen kanske fem gånger och får fortfarande gåshud. Det bästa är ändå hur gradvis förvandlingen sker. I början sitter han på bröllopet och säger att det där är hans familj, inte han. Tre timmar senare stängs dörren framför Kay, och då är det för sent. Marlon Brando får all uppmärksamhet, men det här är Al Pacinos film.",
+    "createdAt": "2027-02-13T21:55:08.000Z"
+  },
+  {
+    "userId": "user-1",
+    "firstName": "Anna",
+    "initials": "AB",
+    "month": 2,
+    "rating": 7,
+    "createdAt": "2027-02-20T14:33:30.000Z"
+  },
+  {
+    "userId": "user-3",
+    "firstName": "Fatima",
+    "initials": "FH",
+    "month": 2,
+    "rating": 8,
+    "comment": "Lite svårt att hålla isär alla namn, men vilken stämning!",
+    "createdAt": "2027-02-26T20:09:09.000Z"
+  },
+  {
+    "userId": "user-6",
+    "firstName": "Johan",
+    "initials": "JÖ",
+    "month": 3,
+    "rating": 9,
+    "comment": "Heath Ledger äger varje scen. Man sitter och väntar på att han ska dyka upp igen, och varje gång är han lite mer obehaglig än sist. Inledningen med bankrånet är perfekt: man förstår precis vem han är innan han ens har tagit av sig masken. Aaron Eckhart är också väldigt bra och får alldeles för lite beröm. Hans resa är egentligen den mest tragiska i hela filmen. Enda minuset är att sista halvtimmen känns lite för lång, och att Batmans röst är svår att ta på allvar. Färjescenen är spännande men hade kunnat klippas ner. Trots det är det här fortfarande den bästa superhjältefilmen som gjorts, och jag tror inte att någon kommer att slå den.",
+    "createdAt": "2027-03-05T20:58:14.000Z"
+  },
+  {
+    "userId": "user-8",
+    "firstName": "Anna-Karin",
+    "initials": "AKBL",
+    "month": 3,
+    "rating": 6,
+    "comment": "Lite för mörk för min smak.",
+    "createdAt": "2027-03-10T19:10:00.000Z"
+  },
+  {
+    "userId": "user-5",
+    "firstName": "Anna",
+    "initials": "AK",
+    "month": 3,
+    "rating": 7,
+    "createdAt": "2027-03-11T18:44:51.000Z"
   }
 ]

@@ -1,74 +1,247 @@
 [
   {
     "month": 1,
-    "title": "Testfilm januari",
-    "director": "Test Testsson",
-    "releaseYear": 2000
+    "title": "The Shawshank Redemption",
+    "director": "Frank Darabont",
+    "releaseYear": 1994,
+    "runtimeMinutes": 142,
+    "imdbId": "tt0111161",
+    "imdbRating": 9.3,
+    "imdbVotes": 3278667,
+    "rottenTomatoes": {
+      "id": "m/shawshank_redemption",
+      "score": 89,
+      "reviewCount": 146
+    },
+    "genres": [
+      "Drama"
+    ],
+    "poster": "1.jpg"
   },
   {
     "month": 2,
-    "title": "Testfilm februari",
-    "director": "Test Testsson",
-    "releaseYear": 2001
+    "title": "The Godfather",
+    "director": "Francis Ford Coppola",
+    "releaseYear": 1972,
+    "runtimeMinutes": 175,
+    "imdbId": "tt0068646",
+    "imdbRating": 9.2,
+    "imdbVotes": 2281108,
+    "rottenTomatoes": {
+      "id": "m/the_godfather",
+      "score": 97,
+      "reviewCount": 153
+    },
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "poster": "2.jpg"
   },
   {
     "month": 3,
-    "title": "Testfilm mars",
-    "director": "Test Testsson",
-    "releaseYear": 2002
+    "title": "The Dark Knight",
+    "director": "Christopher Nolan",
+    "releaseYear": 2008,
+    "runtimeMinutes": 152,
+    "imdbId": "tt0468569",
+    "imdbRating": 9.1,
+    "imdbVotes": 3264940,
+    "rottenTomatoes": {
+      "id": "m/the_dark_knight",
+      "score": 94,
+      "reviewCount": 339
+    },
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "poster": "3.jpg"
   },
   {
     "month": 4,
-    "title": "Testfilm april",
-    "director": "Test Testsson",
-    "releaseYear": 2003
+    "title": "The Godfather Part II",
+    "director": "Francis Ford Coppola",
+    "releaseYear": 1974,
+    "runtimeMinutes": 202,
+    "imdbId": "tt0071562",
+    "imdbRating": 9,
+    "imdbVotes": 1529642,
+    "rottenTomatoes": {
+      "id": "m/godfather_part_ii",
+      "score": 96,
+      "reviewCount": 129
+    },
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "poster": "4.jpg"
   },
   {
     "month": 5,
-    "title": "Testfilm maj",
-    "director": "Test Testsson",
-    "releaseYear": 2004
+    "title": "12 Angry Men",
+    "director": "Sidney Lumet",
+    "releaseYear": 1957,
+    "runtimeMinutes": 96,
+    "imdbId": "tt0050083",
+    "imdbRating": 9,
+    "imdbVotes": 1017868,
+    "rottenTomatoes": {
+      "id": "m/1000013_12_angry_men",
+      "score": 100,
+      "reviewCount": 63
+    },
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "poster": "5.jpg"
   },
   {
     "month": 6,
-    "title": "Testfilm juni",
-    "director": "Test Testsson",
-    "releaseYear": 2005
+    "title": "The Lord of the Rings: The Return of the King",
+    "director": "Peter Jackson",
+    "releaseYear": 2003,
+    "runtimeMinutes": 201,
+    "imdbId": "tt0167260",
+    "imdbRating": 9,
+    "imdbVotes": 2216973,
+    "rottenTomatoes": {
+      "id": "m/the_lord_of_the_rings_the_return_of_the_king",
+      "score": 94,
+      "reviewCount": 306
+    },
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "poster": "6.jpg"
   },
   {
     "month": 7,
-    "title": "Testfilm juli",
-    "director": "Test Testsson",
-    "releaseYear": 2006
+    "title": "Schindler's List",
+    "director": "Steven Spielberg",
+    "releaseYear": 1993,
+    "runtimeMinutes": 196,
+    "imdbId": "tt0108052",
+    "imdbRating": 9,
+    "imdbVotes": 1619037,
+    "rottenTomatoes": {
+      "id": "m/schindlers_list",
+      "score": 98,
+      "reviewCount": 135
+    },
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "poster": "7.jpg"
   },
   {
     "month": 8,
-    "title": "Testfilm augusti",
-    "director": "Test Testsson",
-    "releaseYear": 2007
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "director": "Peter Jackson",
+    "releaseYear": 2001,
+    "runtimeMinutes": 178,
+    "imdbId": "tt0120737",
+    "imdbRating": 8.9,
+    "imdbVotes": 2262923,
+    "rottenTomatoes": {
+      "id": "m/the_lord_of_the_rings_the_fellowship_of_the_ring",
+      "score": 91,
+      "reviewCount": 271
+    },
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "poster": "8.jpg"
   },
   {
     "month": 9,
-    "title": "Testfilm september",
-    "director": "Test Testsson",
-    "releaseYear": 2008
+    "title": "Pulp Fiction",
+    "director": "Quentin Tarantino",
+    "releaseYear": 1994,
+    "runtimeMinutes": 154,
+    "imdbId": "tt0110912",
+    "imdbRating": 8.8,
+    "imdbVotes": 2491969,
+    "rottenTomatoes": {
+      "id": "m/pulp_fiction",
+      "score": 92,
+      "reviewCount": 185
+    },
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "poster": "9.jpg"
   },
   {
     "month": 10,
-    "title": "Testfilm oktober",
-    "director": "Test Testsson",
-    "releaseYear": 2009
+    "title": "The Good, the Bad and the Ugly",
+    "director": "Sergio Leone",
+    "releaseYear": 1966,
+    "runtimeMinutes": 178,
+    "imdbId": "tt0060196",
+    "imdbRating": 8.8,
+    "imdbVotes": 910488,
+    "rottenTomatoes": {
+      "id": "m/the_good_the_bad_and_the_ugly",
+      "score": 97,
+      "reviewCount": 76
+    },
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Western"
+    ],
+    "poster": "10.jpg"
   },
   {
     "month": 11,
-    "title": "Testfilm november",
-    "director": "Test Testsson",
-    "releaseYear": 2010
+    "title": "Forrest Gump",
+    "director": "Robert Zemeckis",
+    "releaseYear": 1994,
+    "runtimeMinutes": 141,
+    "imdbId": "tt0109830",
+    "imdbRating": 8.8,
+    "imdbVotes": 2562898,
+    "rottenTomatoes": {
+      "id": "m/forrest_gump",
+      "score": 75,
+      "reviewCount": 157
+    },
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "poster": "11.jpg"
   },
   {
     "month": 12,
-    "title": "Testfilm december",
-    "director": "Test Testsson",
-    "releaseYear": 2011
+    "title": "The Lord of the Rings: The Two Towers",
+    "director": "Peter Jackson",
+    "releaseYear": 2002,
+    "runtimeMinutes": 179,
+    "imdbId": "tt0167261",
+    "imdbRating": 8.8,
+    "imdbVotes": 2005547,
+    "rottenTomatoes": {
+      "id": "m/the_lord_of_the_rings_the_two_towers",
+      "score": 95,
+      "reviewCount": 289
+    },
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "poster": "12.jpg"
   }
 ]

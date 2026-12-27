@@ -5,17 +5,22 @@
 - [x] Vite + React + TypeScript + MUI + MUI icons
 - [x] Git repo + `.gitignore` (exclude raw CSV exports)
 - [x] Deploy workflow (GitHub Actions)
-- [ ] Later: push, make repo public, enable Pages, deploy on push
+- [ ] Later: make repo public, enable Pages, deploy on push, ask search engines not to list the site
 
 ## 2. Backend (data)
 - [x] Define types: `Film`, `Review`
 - [x] `films.json`: one film per month, dummy films until the real ones are chosen
 - [x] Script: Google Forms CSV → `reviews.json` (first name + initials, no last name)
 - [x] Validate in script: unknown month, invalid rating, duplicate reviews
-- [ ] Replace dummy films with the real ones
+- [ ] Replace dummy films and reviews with the real ones
 
 ## 3. Frontend (Swedish, mobile first)
-- [ ] Theme + layout + navigation
-- [ ] Decide on pages
-- [ ] Build pages, one at a time
+- [x] Theme + layout + navigation
+- [x] Empty pages
+- [x] Calendar: browse months, spoiler free, upcoming months locked, link to Google Form
+- [x] Film page: top part (poster, facts, IMDb)
+- [x] Film page: genres, accordions with our reviews, IMDb and Rotten Tomatoes
+- [ ] About page (text to be written)
+- [ ] Reviewers: list + one page per person
+- [ ] Update favicon and review the logo
 - [ ] Test on mobile

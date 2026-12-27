@@ -10,6 +10,10 @@ npm install   # first time only
 npm run dev
 ```
 
+Films are revealed on the first day of their month. To preview another date, create
+`.env.development.local` with for example `VITE_TODAY=2027-03-15` and restart. It only
+affects `npm run dev`, never the published site.
+
 ## Update reviews
 
 1. In Google Forms, export **all** responses as CSV. The import replaces every existing review.
@@ -22,7 +26,7 @@ If you rename a question in the form, update `columns` in `scripts/parseReviews.
 
 ## Update films
 
-Edit `src/data/films.json`. There must be exactly one film per month (1–12).
+Edit `src/data/films.json` and put the poster in `public/posters`. There must be exactly one film per month (1–12).
 
 ## Checks
 

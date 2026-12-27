@@ -55,7 +55,24 @@ function parseName(value: string): string {
   return name
 }
 
-const initial = (name: string) => [...name][0].toLocaleUpperCase('sv')
+const maxInitials = 4
+
+// Written in lowercase in last names, e.g. "van Dijk" and "af Ek".
+const particles = new Set(
+  ['af', 'av', 'da', 'de', 'den', 'der', 'dos', 'du', 'ten', 'ter', 'van', 'von', 'zu'],
+)
+
+/** One letter per part of the name: "Eva-Lisa Ek" is ELE, "Jan van Dijk" is JvD. */
+function getInitials(firstName: string, lastName: string): string {
+  const getParts = (name: string) => name.split(/[\s-]+/).filter((part) => /^\p{L}/u.test(part))
+  const upper = (part: string) => [...part][0].toLocaleUpperCase('sv')
+
+  const lastNameInitials = getParts(lastName).map((part, index, parts) => {
+    const isParticle = index < parts.length - 1 && particles.has(part.toLowerCase())
+    return isParticle ? part[0].toLowerCase() : upper(part)
+  })
+  return [...getParts(firstName).map(upper), ...lastNameInitials].slice(0, maxInitials).join('')
+}
 
 /**
  * Converts a Google Forms export to reviews, oldest first. Last names are only used to
@@ -99,7 +116,7 @@ export function parseReviews(csv: string): Review[] {
       user = {
         userId: `user-${users.size + 1}`,
         firstName,
-        initials: initial(firstName) + initial(lastName),
+        initials: getInitials(firstName, lastName),
       }
       users.set(nameKey, user)
     }

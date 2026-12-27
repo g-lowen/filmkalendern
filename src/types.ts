@@ -4,6 +4,22 @@ export interface Film {
   title: string
   director: string
   releaseYear: number
+  runtimeMinutes: number
+  genres: string[]
+  imdbId: string
+  /** IMDb score when the film was added, not updated automatically. */
+  imdbRating: number
+  imdbVotes: number
+  /** Also from when the film was added. */
+  rottenTomatoes?: {
+    /** The part of the URL after rottentomatoes.com/, e.g. "m/pulp_fiction". */
+    id: string
+    /** Percentage of critics' reviews that are positive. */
+    score: number
+    reviewCount: number
+  }
+  /** File name in public/posters. */
+  poster?: string
 }
 
 export interface Review {

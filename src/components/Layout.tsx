@@ -1,0 +1,111 @@
+import CalendarMonthIcon from '@mui/icons-material/CalendarMonth'
+import InfoIcon from '@mui/icons-material/Info'
+import MovieIcon from '@mui/icons-material/Movie'
+import PeopleIcon from '@mui/icons-material/People'
+import AppBar from '@mui/material/AppBar'
+import BottomNavigation from '@mui/material/BottomNavigation'
+import BottomNavigationAction from '@mui/material/BottomNavigationAction'
+import Box from '@mui/material/Box'
+import Button from '@mui/material/Button'
+import Container from '@mui/material/Container'
+import Paper from '@mui/material/Paper'
+import Toolbar from '@mui/material/Toolbar'
+import Typography from '@mui/material/Typography'
+import { Link, Outlet, ScrollRestoration, useLocation } from 'react-router'
+
+const navItems = [
+  { label: 'Kalender', to: '/', icon: <CalendarMonthIcon /> },
+  { label: 'Recensenter', to: '/recensenter', icon: <PeopleIcon /> },
+  { label: 'Om', to: '/om', icon: <InfoIcon /> },
+]
+
+/** The nav item a path belongs to. Film pages are reached from the calendar. */
+function getActiveItem(pathname: string): string | null {
+  if (pathname === '/' || pathname.startsWith('/film/')) return '/'
+  return navItems.find(({ to }) => to !== '/' && pathname.startsWith(to))?.to ?? null
+}
+
+/** Navigation is in the top bar on larger screens and at the bottom on mobile. */
+export default function Layout() {
+  const active = getActiveItem(useLocation().pathname)
+
+  return (
+    <Box sx={{ minHeight: '100dvh', display: 'flex', flexDirection: 'column' }}>
+      <AppBar position="sticky" color="default" elevation={0}>
+        <Toolbar>
+          <Box
+            component={Link}
+            to="/"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: 1,
+              color: 'inherit',
+              textDecoration: 'none',
+            }}
+          >
+            <MovieIcon color="primary" />
+            <Typography
+              component="span"
+              sx={{ typography: 'h2', fontSize: '1.75rem', lineHeight: 1 }}
+            >
+              Filmkalendern
+            </Typography>
+          </Box>
+          <Box
+            component="nav"
+            aria-label="Huvudmeny"
+            sx={{ display: { xs: 'none', sm: 'flex' }, gap: 1, ml: 'auto' }}
+          >
+            {navItems.map(({ label, to, icon }) => (
+              <Button
+                key={to}
+                component={Link}
+                to={to}
+                startIcon={icon}
+                color={active === to ? 'primary' : 'inherit'}
+                aria-current={active === to ? 'page' : undefined}
+              >
+                {label}
+              </Button>
+            ))}
+          </Box>
+        </Toolbar>
+      </AppBar>
+
+      <Container component="main" maxWidth="md" sx={{ flexGrow: 1, py: { xs: 3, sm: 5 } }}>
+        <Outlet />
+      </Container>
+
+      <Paper
+        component="nav"
+        aria-label="Huvudmeny"
+        square
+        elevation={8}
+        sx={{
+          display: { xs: 'block', sm: 'none' },
+          position: 'sticky',
+          bottom: 0,
+          zIndex: 'appBar',
+          pb: 'env(safe-area-inset-bottom)',
+        }}
+      >
+        <BottomNavigation value={active} showLabels sx={{ bgcolor: 'transparent' }}>
+          {navItems.map(({ label, to, icon }) => (
+            <BottomNavigationAction
+              key={to}
+              component={Link}
+              to={to}
+              value={to}
+              label={label}
+              icon={icon}
+              aria-current={active === to ? 'page' : undefined}
+            />
+          ))}
+        </BottomNavigation>
+      </Paper>
+
+      <ScrollRestoration />
+    </Box>
+  )
+}
