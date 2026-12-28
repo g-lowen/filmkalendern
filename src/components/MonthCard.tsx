@@ -2,7 +2,7 @@ import Box from '@mui/material/Box'
 import type { ReactNode } from 'react'
 
 interface Props {
-  /** Dims and blurs the background, for months that aren't revealed yet. */
+  /** For months that aren't revealed yet. Blurs the background image beyond recognition. */
   locked?: boolean
   /** Shown blurred behind the content. */
   backgroundImage?: string
@@ -51,9 +51,10 @@ export default function MonthCard({ locked = false, backgroundImage, children }:
           sx={{
             position: 'absolute',
             inset: 0,
-            opacity: 0.35,
-            filter: 'blur(24px)',
-            transform: 'scale(1.2)',
+            opacity: locked ? 0.5 : 0.35,
+            filter: locked ? 'blur(40px)' : 'blur(24px)',
+            // Hides the faded edges that the blur creates.
+            transform: locked ? 'scale(1.4)' : 'scale(1.2)',
             background: `url("${backgroundImage}") center / cover`,
           }}
         />
