@@ -1,246 +1,245 @@
 [
   {
     "month": 1,
-    "title": "The Shawshank Redemption",
-    "director": "Frank Darabont",
-    "releaseYear": 1994,
-    "runtimeMinutes": 142,
-    "imdbId": "tt0111161",
-    "imdbRating": 9.3,
-    "imdbVotes": 3278667,
+    "title": "Retfærdighedens ryttere",
+    "director": "Anders Thomas Jensen",
+    "releaseYear": 2020,
+    "runtimeMinutes": 116,
+    "imdbId": "tt11655202",
+    "imdbRating": 7.5,
+    "imdbVotes": 79458,
     "rottenTomatoes": {
-      "id": "m/shawshank_redemption",
-      "score": 89,
-      "reviewCount": 146
+      "id": "m/riders_of_justice",
+      "score": 96,
+      "reviewCount": 141
     },
     "genres": [
+      "Action",
+      "Comedy",
       "Drama"
     ],
     "poster": "1.jpg"
   },
   {
     "month": 2,
-    "title": "The Godfather",
-    "director": "Francis Ford Coppola",
-    "releaseYear": 1972,
-    "runtimeMinutes": 175,
-    "imdbId": "tt0068646",
-    "imdbRating": 9.2,
-    "imdbVotes": 2281108,
+    "title": "Club Kid",
+    "director": "Jordan Firstman",
+    "releaseYear": 2026,
+    "runtimeMinutes": 122,
+    "imdbId": "tt38058097",
+    "imdbRating": 8,
+    "imdbVotes": 11469,
     "rottenTomatoes": {
-      "id": "m/the_godfather",
-      "score": 97,
-      "reviewCount": 153
+      "id": "m/club_kid",
+      "score": 98,
+      "reviewCount": 190
     },
     "genres": [
-      "Crime",
+      "Comedy",
       "Drama"
     ],
     "poster": "2.jpg"
   },
   {
     "month": 3,
-    "title": "The Dark Knight",
-    "director": "Christopher Nolan",
-    "releaseYear": 2008,
-    "runtimeMinutes": 152,
-    "imdbId": "tt0468569",
-    "imdbRating": 9.1,
-    "imdbVotes": 3264940,
+    "title": "Sexy Beast",
+    "director": "Jonathan Glazer",
+    "releaseYear": 2000,
+    "runtimeMinutes": 89,
+    "imdbId": "tt0203119",
+    "imdbRating": 7.3,
+    "imdbVotes": 78113,
     "rottenTomatoes": {
-      "id": "m/the_dark_knight",
-      "score": 94,
-      "reviewCount": 339
+      "id": "m/sexy_beast",
+      "score": 87,
+      "reviewCount": 143
     },
     "genres": [
-      "Action",
       "Crime",
-      "Drama"
+      "Drama",
+      "Thriller"
     ],
     "poster": "3.jpg"
   },
   {
     "month": 4,
-    "title": "The Godfather Part II",
-    "director": "Francis Ford Coppola",
-    "releaseYear": 1974,
-    "runtimeMinutes": 202,
-    "imdbId": "tt0071562",
-    "imdbRating": 9,
-    "imdbVotes": 1529642,
+    "title": "This Is Spinal Tap",
+    "director": "Rob Reiner",
+    "releaseYear": 1984,
+    "runtimeMinutes": 82,
+    "imdbId": "tt0088258",
+    "imdbRating": 7.9,
+    "imdbVotes": 162692,
     "rottenTomatoes": {
-      "id": "m/godfather_part_ii",
-      "score": 96,
-      "reviewCount": 129
+      "id": "m/this_is_spinal_tap",
+      "score": 98,
+      "reviewCount": 181
     },
     "genres": [
-      "Crime",
-      "Drama"
+      "Comedy",
+      "Mockumentary",
+      "Music"
     ],
     "poster": "4.jpg"
   },
   {
     "month": 5,
-    "title": "12 Angry Men",
-    "director": "Sidney Lumet",
-    "releaseYear": 1957,
-    "runtimeMinutes": 96,
-    "imdbId": "tt0050083",
-    "imdbRating": 9,
-    "imdbVotes": 1017868,
+    "title": "Some Kind of Heaven",
+    "director": "Lance Oppenheim",
+    "releaseYear": 2020,
+    "runtimeMinutes": 81,
+    "imdbId": "tt11358166",
+    "imdbRating": 7.2,
+    "imdbVotes": 5142,
     "rottenTomatoes": {
-      "id": "m/1000013_12_angry_men",
-      "score": 100,
-      "reviewCount": 63
+      "id": "m/some_kind_of_heaven",
+      "score": 93,
+      "reviewCount": 83
     },
     "genres": [
-      "Crime",
-      "Drama"
+      "Documentary"
     ],
     "poster": "5.jpg"
   },
   {
     "month": 6,
-    "title": "The Lord of the Rings: The Return of the King",
-    "director": "Peter Jackson",
-    "releaseYear": 2003,
-    "runtimeMinutes": 201,
-    "imdbId": "tt0167260",
-    "imdbRating": 9,
-    "imdbVotes": 2216973,
+    "title": "Dazed and Confused",
+    "director": "Richard Linklater",
+    "releaseYear": 1993,
+    "runtimeMinutes": 103,
+    "imdbId": "tt0106677",
+    "imdbRating": 7.6,
+    "imdbVotes": 220733,
     "rottenTomatoes": {
-      "id": "m/the_lord_of_the_rings_the_return_of_the_king",
+      "id": "m/dazed_and_confused",
       "score": 94,
-      "reviewCount": 306
+      "reviewCount": 67
     },
     "genres": [
-      "Adventure",
-      "Drama",
-      "Fantasy"
+      "Comedy",
+      "Coming-of-age"
     ],
     "poster": "6.jpg"
   },
   {
     "month": 7,
-    "title": "Schindler's List",
-    "director": "Steven Spielberg",
-    "releaseYear": 1993,
-    "runtimeMinutes": 196,
-    "imdbId": "tt0108052",
-    "imdbRating": 9,
-    "imdbVotes": 1619037,
+    "title": "Point Break",
+    "director": "Kathryn Bigelow",
+    "releaseYear": 1991,
+    "runtimeMinutes": 122,
+    "imdbId": "tt0102685",
+    "imdbRating": 7.3,
+    "imdbVotes": 232958,
     "rottenTomatoes": {
-      "id": "m/schindlers_list",
-      "score": 98,
-      "reviewCount": 135
+      "id": "m/point_break",
+      "score": 69,
+      "reviewCount": 78
     },
     "genres": [
-      "Biography",
-      "Drama",
-      "History"
+      "Action",
+      "Crime",
+      "Thriller"
     ],
     "poster": "7.jpg"
   },
   {
     "month": 8,
-    "title": "The Lord of the Rings: The Fellowship of the Ring",
-    "director": "Peter Jackson",
-    "releaseYear": 2001,
-    "runtimeMinutes": 178,
-    "imdbId": "tt0120737",
-    "imdbRating": 8.9,
-    "imdbVotes": 2262923,
+    "title": "Drop Dead Gorgeous",
+    "director": "Michael Patrick Jann",
+    "releaseYear": 1999,
+    "runtimeMinutes": 97,
+    "imdbId": "tt0157503",
+    "imdbRating": 6.7,
+    "imdbVotes": 46510,
     "rottenTomatoes": {
-      "id": "m/the_lord_of_the_rings_the_fellowship_of_the_ring",
-      "score": 91,
-      "reviewCount": 271
+      "id": "m/drop_dead_gorgeous",
+      "score": 46,
+      "reviewCount": 68
     },
     "genres": [
-      "Adventure",
-      "Drama",
-      "Fantasy"
+      "Comedy",
+      "Mockumentary"
     ],
     "poster": "8.jpg"
   },
   {
     "month": 9,
-    "title": "Pulp Fiction",
-    "director": "Quentin Tarantino",
-    "releaseYear": 1994,
-    "runtimeMinutes": 154,
-    "imdbId": "tt0110912",
-    "imdbRating": 8.8,
-    "imdbVotes": 2491969,
+    "title": "Thirteen",
+    "director": "Catherine Hardwicke",
+    "releaseYear": 2003,
+    "runtimeMinutes": 100,
+    "imdbId": "tt0328538",
+    "imdbRating": 6.8,
+    "imdbVotes": 109006,
     "rottenTomatoes": {
-      "id": "m/pulp_fiction",
-      "score": 92,
-      "reviewCount": 185
+      "id": "m/thirteen",
+      "score": 80,
+      "reviewCount": 143
     },
     "genres": [
-      "Crime",
+      "Coming-of-age",
       "Drama"
     ],
     "poster": "9.jpg"
   },
   {
     "month": 10,
-    "title": "The Good, the Bad and the Ugly",
-    "director": "Sergio Leone",
-    "releaseYear": 1966,
-    "runtimeMinutes": 178,
-    "imdbId": "tt0060196",
-    "imdbRating": 8.8,
-    "imdbVotes": 910488,
+    "title": "Memories of Murder",
+    "director": "Bong Joon-ho",
+    "releaseYear": 2003,
+    "runtimeMinutes": 131,
+    "imdbId": "tt0353969",
+    "imdbRating": 8.1,
+    "imdbVotes": 281271,
     "rottenTomatoes": {
-      "id": "m/the_good_the_bad_and_the_ugly",
-      "score": 97,
-      "reviewCount": 76
+      "id": "m/memories_of_murder_2003",
+      "score": 95,
+      "reviewCount": 78
     },
     "genres": [
-      "Adventure",
+      "Crime",
       "Drama",
-      "Western"
+      "Mystery"
     ],
     "poster": "10.jpg"
   },
   {
     "month": 11,
-    "title": "Forrest Gump",
-    "director": "Robert Zemeckis",
-    "releaseYear": 1994,
-    "runtimeMinutes": 141,
-    "imdbId": "tt0109830",
-    "imdbRating": 8.8,
-    "imdbVotes": 2562898,
+    "title": "Barton Fink",
+    "director": "Joel & Ethan Coen",
+    "releaseYear": 1991,
+    "runtimeMinutes": 116,
+    "imdbId": "tt0101410",
+    "imdbRating": 7.6,
+    "imdbVotes": 137351,
     "rottenTomatoes": {
-      "id": "m/forrest_gump",
-      "score": 75,
-      "reviewCount": 157
+      "id": "m/barton_fink",
+      "score": 89,
+      "reviewCount": 65
     },
     "genres": [
+      "Comedy",
       "Drama",
-      "Romance"
+      "Thriller"
     ],
     "poster": "11.jpg"
   },
   {
     "month": 12,
-    "title": "The Lord of the Rings: The Two Towers",
-    "director": "Peter Jackson",
-    "releaseYear": 2002,
-    "runtimeMinutes": 179,
-    "imdbId": "tt0167261",
-    "imdbRating": 8.8,
-    "imdbVotes": 2005547,
+    "title": "Small Things Like These",
+    "director": "Tim Mielants",
+    "releaseYear": 2024,
+    "runtimeMinutes": 98,
+    "imdbId": "tt27196021",
+    "imdbRating": 6.7,
+    "imdbVotes": 42227,
     "rottenTomatoes": {
-      "id": "m/the_lord_of_the_rings_the_two_towers",
-      "score": 95,
-      "reviewCount": 289
+      "id": "m/small_things_like_these",
+      "score": 94,
+      "reviewCount": 123
     },
     "genres": [
-      "Adventure",
-      "Drama",
-      "Fantasy"
+      "Drama"
     ],
     "poster": "12.jpg"
   }

@@ -9,10 +9,11 @@
 
 ## 2. Backend (data)
 - [x] Define types: `Film`, `Review`
-- [x] `films.json`: one film per month, dummy films until the real ones are chosen
+- [x] `films.json`: one film per month
 - [x] Script: Google Forms CSV → `reviews.json` (first name + initials, no last name)
 - [x] Validate in script: unknown month, invalid rating, duplicate reviews
-- [ ] Replace dummy films and reviews with the real ones
+- [x] Replace dummy films with the real ones, remove dummy reviews
+- [ ] Import the first real reviews
 
 ## 3. Frontend (Swedish, mobile first)
 - [x] Theme + layout + navigation
