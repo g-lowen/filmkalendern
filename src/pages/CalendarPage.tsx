@@ -1,15 +1,14 @@
-import ChevronLeftIcon from '@mui/icons-material/ChevronLeft'
-import ChevronRightIcon from '@mui/icons-material/ChevronRight'
 import RateReviewIcon from '@mui/icons-material/RateReview'
 import Box from '@mui/material/Box'
 import Button from '@mui/material/Button'
-import IconButton from '@mui/material/IconButton'
 import Stack from '@mui/material/Stack'
 import Typography from '@mui/material/Typography'
-import { useEffect } from 'react'
 import { Link, useSearchParams } from 'react-router'
+import MonthButton from '../components/MonthButton.tsx'
 import MonthCard from '../components/MonthCard.tsx'
+import Poster from '../components/Poster.tsx'
 import ToBeAnnounced from '../components/ToBeAnnounced.tsx'
+import { useMonthArrowKeys } from '../components/useMonthArrowKeys.ts'
 import { usePageTitle } from '../components/usePageTitle.ts'
 import { films, reviewFormUrl } from '../data/index.ts'
 import { monthNames } from '../months.ts'
@@ -24,12 +23,8 @@ function FilmOfTheMonth({ film }: { film: Film }) {
   return (
     <MonthCard backgroundImage={posterUrl}>
       {posterUrl && (
-        <Box
-          component="img"
-          // A new element per film, so the previous poster never lingers while loading.
-          key={posterUrl}
-          src={posterUrl}
-          alt=""
+        <Poster
+          url={posterUrl}
           sx={{
             // Grows on tall phones, and shrinks when a larger screen is too low.
             flex: { xs: '1 0 240px', sm: '0 1 340px' },
@@ -37,8 +32,6 @@ function FilmOfTheMonth({ film }: { film: Film }) {
             maxHeight: { xs: 420, sm: 'none' },
             maxWidth: '100%',
             mb: 2,
-            borderRadius: 1,
-            boxShadow: 8,
           }}
         />
       )}
@@ -61,20 +54,10 @@ export default function CalendarPage() {
   usePageTitle(monthName[0].toUpperCase() + monthName.slice(1))
 
   const goTo = (target: number) => {
-    if (target < 1 || target > 12) return
     setSearchParams({ manad: String(target) }, { replace: true, preventScrollReset: true })
   }
 
-  useEffect(() => {
-    const onKeyDown = (event: KeyboardEvent) => {
-      // Leave browser shortcuts alone, such as Alt + left arrow for going back.
-      if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
-      if (event.key === 'ArrowLeft') goTo(month - 1)
-      if (event.key === 'ArrowRight') goTo(month + 1)
-    }
-    window.addEventListener('keydown', onKeyDown)
-    return () => window.removeEventListener('keydown', onKeyDown)
-  })
+  useMonthArrowKeys(month, goTo)
 
   return (
     <Box
@@ -96,25 +79,11 @@ export default function CalendarPage() {
       }}
     >
       <Box sx={{ mb: 2, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-        <IconButton
-          size="large"
-          aria-label="Föregående månad"
-          disabled={month === 1}
-          onClick={() => goTo(month - 1)}
-        >
-          <ChevronLeftIcon fontSize="large" />
-        </IconButton>
+        <MonthButton direction="previous" month={month} goTo={goTo} />
         <Typography variant="h1" aria-live="polite">
           {monthName}
         </Typography>
-        <IconButton
-          size="large"
-          aria-label="Nästa månad"
-          disabled={month === 12}
-          onClick={() => goTo(month + 1)}
-        >
-          <ChevronRightIcon fontSize="large" />
-        </IconButton>
+        <MonthButton direction="next" month={month} goTo={goTo} />
       </Box>
 
       {film ? <FilmOfTheMonth film={film} /> : <ToBeAnnounced month={month} />}

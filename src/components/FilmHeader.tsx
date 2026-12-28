@@ -6,6 +6,7 @@ import { getMonthFilmName } from '../months.ts'
 import { getPosterUrl } from '../posterUrl.ts'
 import type { Film } from '../types.ts'
 import PageTitle from './PageTitle.tsx'
+import Poster from './Poster.tsx'
 
 function formatRuntime(minutes: number): string {
   return `${Math.floor(minutes / 60)} tim ${minutes % 60} min`
@@ -16,15 +17,14 @@ export default function FilmHeader({ film }: { film: Film }) {
 
   return (
     <Box sx={{ display: 'flex', alignItems: 'flex-start', gap: { xs: 2, sm: 4 } }}>
-      {posterUrl && (
-        <Box
-          component="img"
-          src={posterUrl}
-          alt=""
-          sx={{ width: { xs: 120, sm: 220 }, flexShrink: 0, borderRadius: 1, boxShadow: 8 }}
-        />
-      )}
-      <Box sx={{ minWidth: 0 }}>
+      {posterUrl && <Poster url={posterUrl} sx={{ width: { xs: 120, sm: 220 }, flexShrink: 0 }} />}
+      {/* Smaller title on phones, so that long words fit next to the poster. */}
+      <Box
+        sx={{
+          minWidth: 0,
+          '& h1': { fontSize: 'clamp(2rem, 8vw, 4rem)', overflowWrap: 'anywhere' },
+        }}
+      >
         <Typography sx={{ color: 'primary.main', fontWeight: 500 }}>
           {getMonthFilmName(film.month)}
         </Typography>
