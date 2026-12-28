@@ -11,6 +11,7 @@ import Paper from '@mui/material/Paper'
 import Toolbar from '@mui/material/Toolbar'
 import Typography from '@mui/material/Typography'
 import { Link, Outlet, ScrollRestoration, useLocation } from 'react-router'
+import PreviewMonthPicker from './PreviewMonthPicker.tsx'
 
 const navItems = [
   { label: 'Kalender', to: '/', icon: <CalendarMonthIcon /> },
@@ -57,6 +58,7 @@ export default function Layout() {
               Filmkalendern
             </Typography>
           </Box>
+          {import.meta.env.DEV && <PreviewMonthPicker />}
           <Box
             component="nav"
             aria-label="Huvudmeny"

@@ -10,9 +10,9 @@ npm install   # first time only
 npm run dev
 ```
 
-Films are revealed on the first day of their month. To preview another date, create
-`.env.development.local` with for example `VITE_TODAY=2027-03-15` and restart. It only
-affects `npm run dev`, never the published site.
+Films are revealed on the first day of their month. To see the app in another month, choose it in the
+top bar. The choice is remembered in the browser. The picker only exists in `npm run dev`, never on the
+published site.
 
 ## Update reviews
 

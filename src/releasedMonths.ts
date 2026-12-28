@@ -1,9 +1,10 @@
 import { getReleasedMonths } from './calendar.ts'
+import { getPreviewMonth } from './previewMonth.ts'
 
-/** VITE_TODAY lets you preview another date during development, see README. */
+/** During development, another month can be chosen in the top bar. */
 export function getToday(): Date {
-  const override = import.meta.env.DEV ? import.meta.env.VITE_TODAY : undefined
-  return override ? new Date(`${override}T12:00:00`) : new Date()
+  const previewMonth = import.meta.env.DEV && getPreviewMonth()
+  return previewMonth ? new Date(`${previewMonth}-15T12:00:00`) : new Date()
 }
 
 export function isReleased(month: number): boolean {
