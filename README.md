@@ -26,7 +26,9 @@ If you rename a question in the form, update `columns` in `scripts/parseReviews.
 
 ## Update films
 
-Edit `src/data/films.json` and put the poster in `public/posters`. There must be exactly one film per month (1–12).
+Edit `src/data/films.json` and put the poster in `public/posters`, with a small blurred copy
+(120 × 180 px) under the same name in `public/posters/blurred`. There must be exactly one film per
+month (1–12).
 
 ## Checks
 

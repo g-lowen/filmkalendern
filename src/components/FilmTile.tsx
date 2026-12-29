@@ -1,11 +1,12 @@
 import LockIcon from '@mui/icons-material/Lock'
 import Box from '@mui/material/Box'
+import { alpha } from '@mui/material/styles'
 import Typography from '@mui/material/Typography'
 import { Link } from 'react-router'
 import { reviews } from '../data/index.ts'
 import { formatDecimal } from '../formatDecimal.ts'
 import { monthNames } from '../months.ts'
-import { getPosterUrl } from '../posterUrl.ts'
+import { getBlurredPosterUrl, getPosterUrl } from '../posterUrl.ts'
 import { getAverageRating } from '../reviewers.ts'
 import type { Film } from '../types.ts'
 import Poster from './Poster.tsx'
@@ -62,37 +63,27 @@ export function FilmTile({ film, showRating, backTo }: Props) {
 
 /** Stands in for a film that isn't revealed yet: its poster, blurred beyond recognition. */
 export function HiddenFilmTile({ film }: { film: Film }) {
-  const posterUrl = getPosterUrl(film)
+  const posterUrl = getBlurredPosterUrl(film)
 
   return (
     <Box
-      sx={{
-        position: 'relative',
-        overflow: 'hidden',
-        aspectRatio: '2 / 3',
-        display: 'flex',
-        flexDirection: 'column',
-        alignItems: 'center',
-        justifyContent: 'center',
-        borderRadius: 1,
-        bgcolor: 'background.paper',
+      sx={({ palette }) => {
+        const dim = alpha(palette.background.paper, 0.5)
+        return {
+          aspectRatio: '2 / 3',
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          justifyContent: 'center',
+          borderRadius: 1,
+          backgroundColor: palette.background.paper,
+          backgroundImage: posterUrl && `linear-gradient(${dim}, ${dim}), url("${posterUrl}")`,
+          backgroundSize: 'cover',
+        }
       }}
     >
-      <Box
-        aria-hidden
-        sx={{
-          position: 'absolute',
-          inset: 0,
-          opacity: 0.5,
-          filter: 'blur(24px)',
-          transform: 'scale(1.4)',
-          background: posterUrl && `url("${posterUrl}") center / cover`,
-        }}
-      />
-      <LockIcon titleAccess="Hemlig film" sx={{ position: 'relative' }} />
-      <Typography variant="body2" sx={{ position: 'relative' }}>
-        1 {monthNames[film.month - 1]}
-      </Typography>
+      <LockIcon titleAccess="Hemlig film" />
+      <Typography variant="body2">1 {monthNames[film.month - 1]}</Typography>
     </Box>
   )
 }
