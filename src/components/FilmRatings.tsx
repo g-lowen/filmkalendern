@@ -12,7 +12,7 @@ export default function FilmRatings({ film }: { film: Film }) {
 
   return (
     <Box sx={{ mt: 4 }}>
-      <RatingAccordion heading={`Våra recensioner (${filmReviews.length})`}>
+      <RatingAccordion heading={`Filmkalendern (${filmReviews.length})`}>
         <ReviewList reviews={filmReviews} />
       </RatingAccordion>
       <RatingAccordion heading="IMDb">
