@@ -5,7 +5,8 @@
 - [x] Vite + React + TypeScript + MUI + MUI icons
 - [x] Git repo + `.gitignore` (exclude raw CSV exports)
 - [x] Deploy workflow (GitHub Actions)
-- [ ] Later: make repo public, enable Pages, deploy on push, ask search engines not to list the site
+- [x] Ask search engines not to list the site
+- [ ] Later: make repo public, enable Pages, deploy on push
 
 ## 2. Backend (data)
 - [x] Define types: `Film`, `Review`
