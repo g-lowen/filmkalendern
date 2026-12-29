@@ -4,7 +4,7 @@ import { monthNames } from '../src/months.ts'
 import { parseMonth, parseReviews, parseTimestamp } from './parseReviews.ts'
 
 const header =
-  '"Tidstämpel","Förnamn","Efternamn","Välj vilken ""månadensfilm"" du sett","Betyg","Valfri kommentar"'
+  '"Tidstämpel","Förnamn","Efternamn","Vilken månadens film har du sett?","Betyg","Valfri kommentar"'
 const csv = (...rows: string[]) => [header, ...rows].join('\n')
 
 test('converts a response without exposing the last name', () => {

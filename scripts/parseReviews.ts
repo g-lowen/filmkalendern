@@ -7,7 +7,7 @@ const columns = {
   timestamp: 'Tidstämpel',
   firstName: 'Förnamn',
   lastName: 'Efternamn',
-  film: 'Välj vilken "månadensfilm" du sett',
+  film: 'Vilken månadens film har du sett?',
   rating: 'Betyg',
   comment: 'Valfri kommentar',
 }
