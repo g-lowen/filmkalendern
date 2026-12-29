@@ -1,6 +1,6 @@
 import Box from '@mui/material/Box'
 import { Fragment } from 'react'
-import { useNavigate, useParams } from 'react-router'
+import { useLocation, useNavigate, useParams } from 'react-router'
 import BackLink from '../components/BackLink.tsx'
 import FilmHeader from '../components/FilmHeader.tsx'
 import FilmRatings from '../components/FilmRatings.tsx'
@@ -14,8 +14,10 @@ import NotFoundPage from './NotFoundPage.tsx'
 
 function FilmDetails({ film }: { film: Film }) {
   const navigate = useNavigate()
+  // Set when the film was opened from the films page.
+  const { state } = useLocation()
   // Replaces the page in the history, so going back leaves the films in one step.
-  const goTo = (month: number) => navigate(`/film/${month}`, { replace: true })
+  const goTo = (month: number) => navigate(`/film/${month}`, { replace: true, state })
   useMonthArrowKeys(film.month, goTo)
 
   return (
@@ -30,7 +32,11 @@ function FilmDetails({ film }: { film: Film }) {
           '& > a': { mb: 0 },
         }}
       >
-        <BackLink to={`/?manad=${film.month}`}>Till kalendern</BackLink>
+        {state?.backTo ? (
+          <BackLink to={state.backTo}>Alla filmer</BackLink>
+        ) : (
+          <BackLink to={`/?manad=${film.month}`}>Till kalendern</BackLink>
+        )}
         <Box sx={{ mr: -1, whiteSpace: 'nowrap' }}>
           <MonthButton direction="previous" month={film.month} goTo={goTo} />
           <MonthButton direction="next" month={film.month} goTo={goTo} />

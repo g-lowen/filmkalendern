@@ -23,6 +23,7 @@
 - [x] Film page: top part (poster, facts, IMDb)
 - [x] Film page: genres, accordions with our reviews, IMDb and Rotten Tomatoes
 - [x] About page
+- [x] Films: poster grid with a switch for our average ratings
 - [x] Reviewers: list
 - [x] Reviewers: one page per person
 - [x] Update favicon and review the logo
