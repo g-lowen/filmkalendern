@@ -21,7 +21,7 @@
 - [x] Calendar: browse months, spoiler free, upcoming months locked, link to Google Form
 - [x] Film page: top part (poster, facts, IMDb)
 - [x] Film page: genres, accordions with our reviews, IMDb and Rotten Tomatoes
-- [ ] About page (text to be written)
+- [x] About page
 - [x] Reviewers: list
 - [x] Reviewers: one page per person
 - [x] Update favicon and review the logo
