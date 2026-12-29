@@ -5,6 +5,7 @@ import Stack from '@mui/material/Stack'
 import Typography from '@mui/material/Typography'
 import { useParams } from 'react-router'
 import BackLink from '../components/BackLink.tsx'
+import NarrowPage from '../components/NarrowPage.tsx'
 import ReviewedFilm from '../components/ReviewedFilm.tsx'
 import Score from '../components/Score.tsx'
 import UserAvatar from '../components/UserAvatar.tsx'
@@ -21,7 +22,7 @@ function ReviewerDetails({ reviewer }: { reviewer: Reviewer }) {
   usePageTitle(firstName)
 
   return (
-    <>
+    <NarrowPage>
       <BackLink to="/recensenter">Alla recensenter</BackLink>
       <Box sx={{ mb: 3, display: 'flex', alignItems: 'center', gap: 2 }}>
         <UserAvatar userId={userId} initials={initials} size={72} />
@@ -51,7 +52,7 @@ function ReviewerDetails({ reviewer }: { reviewer: Reviewer }) {
           })}
         </Stack>
       </Paper>
-    </>
+    </NarrowPage>
   )
 }
 

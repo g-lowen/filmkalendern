@@ -3,6 +3,7 @@ import Link from "@mui/material/Link";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import type { ReactNode } from "react";
+import NarrowPage from "../components/NarrowPage.tsx";
 import PageTitle from "../components/PageTitle.tsx";
 import { reviewFormUrl } from "../data/index.ts";
 
@@ -25,8 +26,7 @@ function Section({
 
 export default function AboutPage() {
   return (
-    // Keeps the lines short enough to read comfortably.
-    <Box sx={{ maxWidth: "65ch", mx: "auto" }}>
+    <NarrowPage>
       <PageTitle>Om Filmkalendern</PageTitle>
       <Typography>
         Den här sidan är en filmkalender - precis som namnet föreslår.
@@ -76,6 +76,6 @@ export default function AboutPage() {
           Jag uppdaterar sidan med nya recensioner manuellt, så ibland kan det dröja innan din syns.
         </Typography>
       </Section>
-    </Box>
+    </NarrowPage>
   );
 }

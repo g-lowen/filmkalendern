@@ -5,6 +5,7 @@ import ListItemButton from '@mui/material/ListItemButton'
 import Paper from '@mui/material/Paper'
 import Typography from '@mui/material/Typography'
 import { Link } from 'react-router'
+import NarrowPage from '../components/NarrowPage.tsx'
 import PageTitle from '../components/PageTitle.tsx'
 import Score from '../components/Score.tsx'
 import UserAvatar from '../components/UserAvatar.tsx'
@@ -15,7 +16,7 @@ export default function ReviewersPage() {
   const reviewers = getVisibleReviewers()
 
   return (
-    <>
+    <NarrowPage>
       <PageTitle>Recensenter</PageTitle>
       {reviewers.length === 0 ? (
         <Typography>Ingen har recenserat någon film än.</Typography>
@@ -50,6 +51,6 @@ export default function ReviewersPage() {
           </List>
         </Paper>
       )}
-    </>
+    </NarrowPage>
   )
 }
