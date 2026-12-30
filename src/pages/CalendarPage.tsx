@@ -26,8 +26,8 @@ function FilmOfTheMonth({ film }: { film: Film }) {
         <Poster
           url={posterUrl}
           sx={{
-            // Grows on tall phones, and shrinks when a larger screen is too low.
-            flex: { xs: '1 0 240px', sm: '0 1 340px' },
+            // Grows on tall phones, and shrinks when the screen is too low.
+            flex: { xs: '1 1 240px', sm: '0 1 340px' },
             minHeight: 0,
             maxHeight: { xs: 420, sm: 'none' },
             maxWidth: '100%',
@@ -67,15 +67,14 @@ export default function CalendarPage() {
         mx: 'auto',
         display: 'flex',
         flexDirection: 'column',
-        // On larger screens everything fits without scrolling, unless the window is very low.
-        // On mobile the page fills tall screens, but scrolls on small ones instead of shrinking.
+        // Everything fits without scrolling, unless the screen is very low.
         // Subtracts the top bar, the bottom bar on mobile, and the padding in Layout.
-        height: { sm: 'calc(100dvh - 64px - 80px)' },
-        minHeight: {
-          xs: 'min(760px, 100dvh - 56px - 56px - 48px - env(safe-area-inset-bottom))',
-          sm: 440,
+        height: {
+          xs: 'calc(100dvh - 56px - 56px - 48px - env(safe-area-inset-bottom))',
+          sm: 'calc(100dvh - 64px - 80px)',
         },
-        maxHeight: { sm: 620 },
+        minHeight: 440,
+        maxHeight: { xs: 760, sm: 620 },
       }}
     >
       <Box sx={{ mb: 2, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>

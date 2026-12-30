@@ -17,7 +17,7 @@ export default function MonthCard({ locked = false, backgroundImage, children }:
         position: 'relative',
         overflow: 'hidden',
         flexGrow: 1,
-        minHeight: { xs: 370, sm: 0 },
+        minHeight: 0,
         p: { xs: 2, sm: 3 },
         display: 'flex',
         flexDirection: 'column',
