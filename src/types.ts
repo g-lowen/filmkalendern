@@ -7,6 +7,8 @@ export interface Film {
   runtimeMinutes: number
   genres: string[]
   imdbId: string
+  /** The part of the URL after playpilot.com/, e.g. "se/movie/sexy-beast-pptisQn". */
+  playPilotId: string
   /** IMDb score when the film was added, not updated automatically. */
   imdbRating: number
   imdbVotes: number

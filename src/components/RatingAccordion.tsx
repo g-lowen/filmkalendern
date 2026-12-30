@@ -5,7 +5,7 @@ import AccordionSummary from '@mui/material/AccordionSummary'
 import Typography from '@mui/material/Typography'
 import type { ReactNode } from 'react'
 
-/** Ratings from one source. Closed at first, so nobody sees a score by accident. */
+/** Ratings from one source, or where to watch the film. Closed at first, so nobody sees a score by accident. */
 export default function RatingAccordion({
   heading,
   children,

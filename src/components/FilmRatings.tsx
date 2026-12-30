@@ -5,8 +5,9 @@ import type { Film } from '../types.ts'
 import ExternalRating from './ExternalRating.tsx'
 import RatingAccordion from './RatingAccordion.tsx'
 import ReviewList from './ReviewList.tsx'
+import WhereToWatch from './WhereToWatch.tsx'
 
-/** What our own reviewers and other sites think of a film, one accordion per source. */
+/** What our own reviewers and other sites think of a film, and where to watch it. */
 export default function FilmRatings({ film }: { film: Film }) {
   const filmReviews = reviews.filter(({ month }) => month === film.month)
 
@@ -35,6 +36,9 @@ export default function FilmRatings({ film }: { film: Film }) {
           />
         </RatingAccordion>
       )}
+      <RatingAccordion heading="Var kan jag se filmen?">
+        <WhereToWatch film={film} />
+      </RatingAccordion>
     </Box>
   )
 }
